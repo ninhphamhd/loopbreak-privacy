@@ -1,3 +1,3 @@
-# Loopbreak privacy policy
+# Loopbreak privacy policy (moved)
 
-This repository holds only the public privacy policy page for the Loopbreak app (index.html).
+Loopbreak is now called Selfward. The privacy policy moved to https://ninhphamhd.github.io/selfward-privacy/ (repo ninhphamhd/selfward-privacy). This page only forwards visitors there.
